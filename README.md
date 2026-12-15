@@ -4,10 +4,11 @@
 *AI for Polymer Physics (GNN / PINN / RPA–SCFT) · Quantitative Multi-Factor Research · GPU Kernel Optimization*
 
 [![Homepage](https://img.shields.io/badge/Homepage-kachrel.github.io-16284c?style=flat-square)](https://kachrel.github.io/)
-[![RPA Demo](https://img.shields.io/badge/Interactive_Demo-RPA_Playground-1d8f82?style=flat-square)](https://kachrel.github.io/demos.html)
+[![Tutorials](https://img.shields.io/badge/Tutorials-Research_Notes-2f5d8a?style=flat-square)](https://kachrel.github.io/tutorials.html)
+[![RPA Demo](https://img.shields.io/badge/Demo-RPA_Playground-1d8f82?style=flat-square)](https://kachrel.github.io/demos.html)
 [![CV](https://img.shields.io/badge/CV-Web_Resume-c23652?style=flat-square)](https://kachrel.github.io/cv.html)
 [![arXiv](https://img.shields.io/badge/arXiv-2610.20374-b31b1b?style=flat-square)](https://arxiv.org/abs/2610.20374)
-[![Email](https://img.shields.io/badge/Email-25210440034%40m.fudan.edu.cn-475569?style=flat-square)](mailto:25210440034@m.fudan.edu.cn)
+[![Email](https://img.shields.io/badge/Email-Fudan-475569?style=flat-square)](mailto:25210440034@m.fudan.edu.cn)
 
 > Open to **2027 Summer Quantitative Research Internships** (mid/high-frequency equity & multi-factor ML) and **AI4Science** collaborations.
 
@@ -18,6 +19,14 @@
 - **M.S., Polymer Condensed Matter Physics** — *Fudan University* (2025 – 2028, Expected) · GPA 3.55/4.00 · Advised by Prof. Yi-Xin Liu ([Polyorder Lab](https://www.yxliu.group/))
 - **B.Eng., Polymer Materials & Engineering** — *Fudan University* (2021 – 2025) · 2nd/3rd-Prize Scholarships · CUMCM Shanghai 2nd Prize
 - **Research Focus**: Graph representation learning for block copolymer architectures (GINE/RPA), variational residual-constrained surrogates (PINN-DFT/SCFT), cross-sectional alpha modeling & Bayesian HPO, and low-level GPU operator optimization.
+
+---
+
+### Site & Tutorials
+
+- **Interactive Graph Homepage** ([kachrel.github.io](https://kachrel.github.io/)) · **Classic View** ([classic.html](https://kachrel.github.io/classic.html)) — Bilingual (ZH/EN) 3D graph portal connecting academic research, quantitative work, projects, and notes.
+- **Research Tutorials & KaTeX Notes** ([tutorials.html](https://kachrel.github.io/tutorials.html)) — Structured notes across Mathematics & Statistics, ML/AI, Physics & Materials Modeling, Quant Finance, and Computing Systems (featured: [M01 · Linear Algebra Roadmap](https://kachrel.github.io/tutorial.html?slug=math-00-linear-algebra-roadmap)).
+- **Interactive RPA / GINE Playground** ([demos.html](https://kachrel.github.io/demos.html)) — Live browser-side exact Gaussian-chain RPA solver and 5-layer GINE visualization for arbitrary AB multiblock copolymer trees.
 
 ---
 
